@@ -3,7 +3,7 @@
 
 package:
   name: r-googlesheets4
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fe31b35031020d8c0b4c7bc18770feefc0100618dd4a38da9be126bb6439361e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
